@@ -57,7 +57,11 @@ Le code ajouté utilisera des classes, de l'héritage lorsqu'un comportement com
 | 10 | Implémentée, recette visuelle à faire | Ciblage déterministe, boule de feu guidée et rendu poolé |
 | 11 | Implémentée, recette visuelle à faire | Salves autoritaires de trois flèches et rendu interpolé poolé |
 | 12 | Implémentée, recette visuelle à faire | Pipeline générique, interpolation, cache d'assets et chargements annulables |
-| 13 à 17 | À faire | Plans individuels |
+| 13 | Implémentée, recette visuelle à faire | GLB normalisés, registre mesuré, cache partagé et fallback |
+| 14 | Terminée | Résolution centralisée des statistiques, améliorations typées et tirages déterministes |
+| 15 | Terminée | Protocole sans attaque client, validation des entrées et améliorations autorisées par niveau |
+| 16 | Terminée | Tests déterministes serveur, contrats, arrivée tardive et nettoyage du rendu |
+| 17 | Automatisée, recette matérielle à faire | Charge maximale, budgets serveur/réseau/rendu et métriques debug |
 
 ## Critères globaux de fin
 

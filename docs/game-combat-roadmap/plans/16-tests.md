@@ -21,3 +21,7 @@ Garantir le combat indépendamment du rendu et des conditions réseau.
 ## Acceptation
 
 Les tests sont déterministes, les trois sous-dépôts passent le typecheck et les scénarios critiques multijoueurs sont couverts.
+
+## Livraison
+
+Terminée. Les suites couvrent les géométries, cooldowns, cycles d'armes, impacts simultanés, récompenses, grands pas de simulation, quatre joueurs, sérialisation d'une arrivée tardive, nettoyage pendant les chargements asynchrones et calcul radial pur. Le test de sérialisation a également corrigé l'instanciation de `Life` par le décodeur Colyseus.

@@ -18,3 +18,7 @@ Empêcher un client de dicter une cible, un impact ou un montant de dégâts.
 ## Acceptation
 
 Un client modifié ne peut obtenir aucun dégât supplémentaire en forgeant des messages.
+
+## Livraison
+
+Terminée. Le protocole ne contient plus de commande d'attaque ni de cible déclarée par le client. Les mouvements sont validés selon leur structure, leurs valeurs, leur séquence, leur fréquence et un budget temporel serveur. Les choix d'amélioration nécessitent un niveau effectivement gagné et les limites d'entités restent appliquées par joueur et par room.
